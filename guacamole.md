@@ -2,5 +2,5 @@
 
 \## nom nom
 
-\## so tasty more tastier than ur mom
+\## so tasty tastier than ur mom
 
